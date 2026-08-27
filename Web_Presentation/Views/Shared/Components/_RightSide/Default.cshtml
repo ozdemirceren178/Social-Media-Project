@@ -1,0 +1,15 @@
+@model List<Tuple<Topics,int>>
+<div id="topRight" class="p-3">
+    <div class="d-flex align-items-center mb-2">
+        <i class="bi bi-hash text-muted me-2"></i>
+        <span class="fw-semibold small">Öne Çıkan Başlıklar</span>
+    </div>
+    <div class="list-group list-group-flush">
+        @foreach (var item in Model)
+        {
+            <div class="list-group-item border-0 px-0 py-2 d-flex justify-content-between align-items-center">
+                <span class="text-muted small">#@item.Item1.TopicTitle</span>
+                <span class="badge bg-light text-dark"><i class="bi bi-chat-dots me-1"></i>@item.Item2</span>
+            </div>
+        }
+    </div>

@@ -1,0 +1,7 @@
+﻿@model List<Topics>
+<select class="js-example-basic-single form-control" name="TopicId" itemid="topic">
+    @foreach (var item in Model)
+    {                 //value          //
+        <option value="@item.Id">@item.TopicTitle</option>
+    }
+</select>

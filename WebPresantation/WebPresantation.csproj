@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="wwwroot\Social-Media-Project-Frontend-master\.vs\ProjectSettings.json" />
+    <Content Include="wwwroot\Social-Media-Project-Frontend-master\.vs\VSWorkspaceState.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\slnx.sqlite" />
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\youtube-frontend\config\applicationhost.config" />
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\youtube-frontend\FileContentIndex\e4ed0157-913a-4294-8225-22c2d59c08f5.vsidx" />
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\youtube-frontend\FileContentIndex\read.lock" />
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\youtube-frontend\v16\.suo" />
+    <None Include="wwwroot\Social-Media-Project-Frontend-master\.vs\youtube-frontend\v17\.wsuo" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="8.0.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.23" />
+  </ItemGroup>
+
+</Project>
